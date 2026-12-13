@@ -10,5 +10,12 @@
     <language>en</language>
     <itunes:author>Steve Elliott</itunes:author>
     <itunes:explicit>no</itunes:explicit>
+  <item>
+    <title>December 13 — 2 items</title>
+    <pubDate>Sun, 13 Dec 2026 10:09:19 +0000</pubDate>
+    <enclosure url="https://szelliot00-wq.github.io/podcast-feed/audio/2026-12-13.m4a" length="1624595" type="audio/x-m4a"/>
+    <guid isPermaLink="false">digest-2026-12-13</guid>
+    <itunes:duration>197</itunes:duration>
+  </item>
   </channel>
 </rss>
