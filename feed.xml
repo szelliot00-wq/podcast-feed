@@ -11,6 +11,13 @@
     <itunes:author>Steve Elliott</itunes:author>
     <itunes:explicit>no</itunes:explicit>
   <item>
+    <title>Friday, January 1 — 5 items</title>
+    <pubDate>Fri, 01 Jan 2027 08:04:31 +0000</pubDate>
+    <enclosure url="https://szelliot00-wq.github.io/podcast-feed/audio/2027-01-01.m4a" length="2938782" type="audio/x-m4a"/>
+    <guid isPermaLink="false">digest-2027-01-01</guid>
+    <itunes:duration>357</itunes:duration>
+  </item>
+  <item>
     <title>Thursday, December 31 — 5 items</title>
     <pubDate>Thu, 31 Dec 2026 08:04:59 +0000</pubDate>
     <enclosure url="https://szelliot00-wq.github.io/podcast-feed/audio/2026-12-31.m4a" length="3301777" type="audio/x-m4a"/>
